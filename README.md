@@ -15,7 +15,7 @@
 <!-- ANIMATED TYPING LINE — readme-typing-svg. The one moving element. Edit phrases in &lines= (semicolon-separated, URL-encoded). -->
 <p align="center">
   <a href="https://github.com/boazleleina">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+APIs+with+Python%2C+Django+%26+FastA[...]
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Designing+and+operating+production+backend+services;Python+%C2%B7+Django+%C2%B7+FastAPI+%C2%B7+AWS;Infrastructure+as+code%2C+observable+by+default." alt="Typing SVG" />
   </a>
 </p>
 
@@ -36,15 +36,15 @@
 
 ---
 
-### The Engineer Behind The Commits
+### About
 
-As a **backend and cloud engineer**, I build the services that other things depend on — APIs, data flows, and the infrastructure underneath them. I care about code that's readable at 2am and sys[...]
+Backend and cloud engineer with ~2 years of production experience building the services and infrastructure that applications depend on. I work primarily in **Python** across **Django** and **FastAPI**, deploy on **AWS**, and treat infrastructure as code so environments stay reproducible rather than hand-assembled. My interest sits at the seam between application code and the systems that run it — where a clean API, a sensible data model, and reliable deployment all have to hold together at once.
 
-- **Backend & APIs:** Designing and shipping production services in **Python**, primarily with **Django** and **FastAPI** — clean data models, sensible endpoints, and tests that actually catch t[...]
-- **Cloud & Infrastructure:** Deploying and operating on **AWS**, treating infrastructure as code so environments are reproducible instead of hand-assembled.
-- **Automation & Tooling:** Building the small tools that remove friction — from CI pipelines to a local token-usage tracker for the LLM work I run on my own machine.
-- **Currently exploring:** Human-in-the-loop cloud automation and running local models via Ollama — practical AI plumbing, not hype.
-- **Ping me:** <boazleleina@siliconmoran.com>
+- **Backend & APIs** — Building production HTTP services with Django and FastAPI: normalized data models, versioned and validated endpoints, background task queues, and a test suite that fails loudly before a deploy does. Comfortable owning a service from schema design through to the metrics it emits in production.
+- **Cloud & Infrastructure** — Provisioning and operating workloads on AWS with an infrastructure-as-code discipline, so environments are declarative, diffable, and reproducible. Focused on least-privilege access, sane networking boundaries, and keeping cloud spend accountable rather than incidental.
+- **Automation & Tooling** — I build the small internal tools that remove recurring friction. Recent work includes a local token-usage and cost tracker for LLM workloads and a human-in-the-loop agent for surfacing and remediating idle cloud resources — automation that assists an operator rather than acting unsupervised.
+- **Currently going deeper on** — Observability as a first-class concern (structured logging, metrics, and tracing wired in from the start rather than bolted on), and running local models via Ollama to keep AI experimentation fast, private, and cheap.
+- **Reach me** — <boazleleina@siliconmoran.com>
 
 ---
 
@@ -66,10 +66,6 @@ As a **backend and cloud engineer**, I build the services that other things depe
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=boazleleina&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="GitHub Stats" height="180"[...]
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=boazleleina&theme=github-dark-blue&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub Streak" height="1[...]
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=boazleleina&layout=compact&theme=github_dark&hide_border=true&title_color=22D3EE" alt="Top Languages" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=boazleleina&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="" height="180" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=boazleleina&theme=github-dark-blue&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub Streak" height="180" />
 </p>
