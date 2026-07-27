@@ -29,7 +29,9 @@
 
 <!-- WAKATIME BADGE — links to your public WakaTime profile -->
 <p align="center">
-  [![WakaTime Stats](https://wakatime.com/badge/user/boazleleina.svg)](https://wakatime.com/@leleina_boaz)
+  <a href="https://wakatime.com/@leleina_boaz">
+    <img src="https://wakatime.com/badge/user/leleina_boaz.svg" alt="WakaTime" />
+  </a>
 </p>
 
 ---
