@@ -37,7 +37,7 @@ As a **backend and cloud engineer**, I build the services that other things depe
 - **Cloud & Infrastructure:** Deploying and operating on **AWS**, treating infrastructure as code so environments are reproducible instead of hand-assembled.
 - **Automation & Tooling:** Building the small tools that remove friction — from CI pipelines to a local token-usage tracker for the LLM work I run on my own machine.
 - **Currently exploring:** Human-in-the-loop cloud automation and running local models via Ollama — practical AI plumbing, not hype.
-- **Ping me:** <hello@boazleleina.com>
+- **Ping me:** <boazleleina@siliconmoran.com>
 
 ---
 
