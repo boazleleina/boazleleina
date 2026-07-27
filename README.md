@@ -29,6 +29,16 @@
 
 ---
 
+### 📊 Coding Activity
+
+<p align="center">
+  <a href="https://wakatime.com/dashboard">
+    <img src="https://wakatime.com/badge/user/boazleleina.svg" alt="WakaTime" />
+  </a>
+</p>
+
+---
+
 ### The Engineer Behind The Commits
 
 As a **backend and cloud engineer**, I build the services that other things depend on — APIs, data flows, and the infrastructure underneath them. I care about code that's readable at 2am and systems that don't page you at 2am.
