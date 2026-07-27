@@ -29,8 +29,8 @@
 
 <!-- WAKATIME BADGE — links to your public WakaTime profile -->
 <p align="center">
-  <a href="https://wakatime.com/@leleina_boaz">
-    <img src="https://img.shields.io/badge/WakaTime-leleina__boaz-blue?style=for-the-badge&logo=wakatime&logoColor=white" alt="WakaTime" />
+  <a href="https://wakatime.com/@leleina_boaz" target="_blank" rel="noopener noreferrer">
+    <img src="https://wakatime.com/badge/user/018ca1cf-4e5f-42b9-90f3-aabb55ecea4a.svg" alt="wakatime" />
   </a>
 </p>
 
