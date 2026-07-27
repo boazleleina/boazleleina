@@ -30,7 +30,7 @@
 <!-- WAKATIME BADGE — links to your public WakaTime profile -->
 <p align="center">
   <a href="https://wakatime.com/@leleina_boaz">
-    <img src="https://wakatime.com/badge/user/leleina_boaz.svg" alt="WakaTime" />
+    <img src="https://img.shields.io/badge/WakaTime-leleina__boaz-blue?style=for-the-badge&logo=wakatime&logoColor=white" alt="WakaTime" />
   </a>
 </p>
 
