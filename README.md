@@ -27,13 +27,10 @@
   <a href="https://github.com/boazleleina"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
----
-
-### 📊 Coding Activity
-
+<!-- WAKATIME BADGE — links to your public WakaTime profile -->
 <p align="center">
-  <a href="[https://wakatime.com/dashboard](https://wakatime.com/@leleina_boaz)">
-    <img src="https://wakatime.com/badge/user/boazleleina.svg" alt="WakaTime" />
+  <a href="https://wakatime.com/@leleina_boaz">
+    <img src="https://wakatime.com/badge/user/leleina_boaz.svg" alt="WakaTime" />
   </a>
 </p>
 
