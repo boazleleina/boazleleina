@@ -24,8 +24,8 @@
 <!-- SOCIAL / LINK BADGES — shields.io -->
 <p align="center">
   <a href="https://boazleleina.com"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=About.me&logoColor=22D3EE" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/boazleleina"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/siliconmoran"><img src="https://img.shields.io/badge/@siliconmoran-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/boaz-leleina/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/boaz_leleina"><img src="https://img.shields.io/badge/@boaz_leleina-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://github.com/boazleleina"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
