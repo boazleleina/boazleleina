@@ -7,17 +7,15 @@
   ────────────────────────────────────────────────────────────
 -->
 
-<!-- HEADER BANNER — capsule-render. Gradient goes 0F172A (slate) → 22D3EE (cyan) -->
+<h1 align="center">Boaz Leleina</h1>
 <p align="center">
-  <a href="https://boazleleina.com">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:22D3EE&height=250&section=header&text=Boaz%20Leleina&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Backend%20%7C%20Cloud%20%7C%20Platform%20Engineering&descAlignY=55&descSize=25&stroke=0F172A" alt="Boaz Leleina" />
-  </a>
+  <em>Backend&nbsp;&nbsp;·&nbsp;&nbsp;Cloud&nbsp;&nbsp;·&nbsp;&nbsp;Platform Engineering</em>
 </p>
 
-<!-- ANIMATED TYPING LINE — readme-typing-svg. Add/remove phrases in &lines= (semicolon-separated) -->
+<!-- ANIMATED TYPING LINE — readme-typing-svg. The one moving element. Edit phrases in &lines= (semicolon-separated, URL-encoded). -->
 <p align="center">
   <a href="https://github.com/boazleleina">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Backend+%7C+Cloud+%7C+Platform+Engineering;Building+APIs+with+Python%2C+Django+%26+FastAPI;Shipping+on+AWS+with+Infrastructure+as+Code;Running+LLMs+locally%2C+one+container+at+a+time." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+APIs+with+Python%2C+Django+%26+FastAPI;Shipping+on+AWS+with+Infrastructure+as+Code;Running+LLMs+locally%2C+one+container+at+a+time." alt="Typing SVG" />
   </a>
 </p>
 
