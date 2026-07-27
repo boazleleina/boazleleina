@@ -32,7 +32,7 @@
 ### 📊 Coding Activity
 
 <p align="center">
-  <a href="https://wakatime.com/dashboard">
+  <a href="[https://wakatime.com/dashboard](https://wakatime.com/@leleina_boaz)">
     <img src="https://wakatime.com/badge/user/boazleleina.svg" alt="WakaTime" />
   </a>
 </p>
