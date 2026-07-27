@@ -15,7 +15,7 @@
 <!-- ANIMATED TYPING LINE — readme-typing-svg. The one moving element. Edit phrases in &lines= (semicolon-separated, URL-encoded). -->
 <p align="center">
   <a href="https://github.com/boazleleina">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+APIs+with+Python%2C+Django+%26+FastAPI;Shipping+on+AWS+with+Infrastructure+as+Code;Running+LLMs+locally%2C+one+container+at+a+time." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+APIs+with+Python%2C+Django+%26+FastA[...]
   </a>
 </p>
 
@@ -30,7 +30,7 @@
 <!-- WAKATIME BADGE — links to your public WakaTime profile -->
 <p align="center">
   <a href="https://wakatime.com/@leleina_boaz">
-    <img src="https://wakatime.com/badge/user/leleina_boaz.svg" alt="WakaTime" />
+    <img src="https://wakatime.com/badge/user/boazleleina.svg" alt="WakaTime" />
   </a>
 </p>
 
@@ -38,9 +38,9 @@
 
 ### The Engineer Behind The Commits
 
-As a **backend and cloud engineer**, I build the services that other things depend on — APIs, data flows, and the infrastructure underneath them. I care about code that's readable at 2am and systems that don't page you at 2am.
+As a **backend and cloud engineer**, I build the services that other things depend on — APIs, data flows, and the infrastructure underneath them. I care about code that's readable at 2am and sys[...]
 
-- **Backend & APIs:** Designing and shipping production services in **Python**, primarily with **Django** and **FastAPI** — clean data models, sensible endpoints, and tests that actually catch things.
+- **Backend & APIs:** Designing and shipping production services in **Python**, primarily with **Django** and **FastAPI** — clean data models, sensible endpoints, and tests that actually catch t[...]
 - **Cloud & Infrastructure:** Deploying and operating on **AWS**, treating infrastructure as code so environments are reproducible instead of hand-assembled.
 - **Automation & Tooling:** Building the small tools that remove friction — from CI pipelines to a local token-usage tracker for the LLM work I run on my own machine.
 - **Currently exploring:** Human-in-the-loop cloud automation and running local models via Ollama — practical AI plumbing, not hype.
@@ -66,8 +66,8 @@ As a **backend and cloud engineer**, I build the services that other things depe
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=boazleleina&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=boazleleina&theme=github-dark-blue&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub Streak" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=boazleleina&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="GitHub Stats" height="180"[...]
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=boazleleina&theme=github-dark-blue&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub Streak" height="1[...]
 </p>
 
 <p align="center">
