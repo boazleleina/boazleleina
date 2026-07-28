@@ -66,6 +66,5 @@ Backend and cloud engineer with ~2 years of production experience building the s
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=boazleleina&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=boazleleina&theme=github-dark-blue&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub Streak" height="180" />
-</p>
+ <img src="https://github-readme-stats.vercel.app/api?username=boazleleina&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="" height="180" />
+  <img src="https://streak-stats.demolab.com/?user=boazleleina&theme=github-dark-blue&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub Streak" height="180" /></p>
