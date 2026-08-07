@@ -44,7 +44,7 @@ Backend and cloud engineer with ~2 years of production experience building the s
 - **Cloud & Infrastructure** — Provisioning and operating workloads on AWS with an infrastructure-as-code discipline, so environments are declarative, diffable, and reproducible. Focused on least-privilege access, sane networking boundaries, and keeping cloud spend accountable rather than incidental.
 - **Automation & Tooling** — I build the small internal tools that remove recurring friction. Recent work includes a local token-usage and cost tracker for LLM workloads and a human-in-the-loop agent for surfacing and remediating idle cloud resources — automation that assists an operator rather than acting unsupervised.
 - **Currently going deeper on** — Observability as a first-class concern (structured logging, metrics, and tracing wired in from the start rather than bolted on), and running local models via Ollama to keep AI experimentation fast, private, and cheap.
-- **Reach me** — <boaz@sboazleleina.com>
+- **Reach me** — <boaz@boazleleina.com>
 
 ---
 
