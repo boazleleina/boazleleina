@@ -9,13 +9,13 @@
 
 <h1 align="center">Boaz Leleina</h1>
 <p align="center">
-  <em>Backend&nbsp;&nbsp;·&nbsp;&nbsp;Cloud&nbsp;&nbsp;·&nbsp;&nbsp;Platform Engineering</em>
+  <em>Software Engineer&nbsp;&nbsp;·&nbsp;&nbsp;Backend&nbsp;&nbsp;·&nbsp;&nbsp;Cloud&nbsp;&nbsp;·&nbsp;&nbsp;Platform Engineering</em>
 </p>
 
-<!-- ANIMATED TYPING LINE — readme-typing-svg. The one moving element. Edit phrases in &lines= (semicolon-separated, URL-encoded). -->
+<!-- ANIMATED TYPING LINE -->
 <p align="center">
   <a href="https://github.com/boazleleina">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Designing+and+operating+production+backend+services;Python+%C2%B7+Django+%C2%B7+FastAPI+%C2%B7+AWS;Infrastructure+as+code%2C+observable+by+default." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=720&lines=Designing+and+operating+well-architected+systems;React+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+Python+%C2%B7+Django+%C2%B7+AWS;Interface+to+infrastructure%2C+observable+by+default." alt="Typing SVG" />
   </a>
 </p>
 
